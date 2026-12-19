@@ -18,9 +18,7 @@ I'm passionate about technology, programming, creativity, and building useful di
 - 💻 Full Stack Developer.
 - 🐍 Python Developer.
 - 🎨 Graphic Designer.
-- 🌱 Continuously learning new technologies.
-- 🎯 Focused on developing my skills in software and web development.
-- 🤝 Interested in collaboration, creative projects, and open-source development.
+- ⚙️ C++ Developer
 
 ---
 
