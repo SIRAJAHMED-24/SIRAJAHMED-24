@@ -2,9 +2,9 @@
 
 ### 💻 Full Stack Developer | 🐍 Python Developer | 🎨 Graphic Designer | 🎓 Computer Science Student
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Python+Developer;Creative+Graphic+Designer;Computer+Science+Student](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=23\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=750\&lines=Full+Stack+Developer;Python+Developer;Creative+Graphic+Designer;Computer+Science+Student)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Python+Developer;Creative+Graphic+Designer;Computer+Science+Student" alt="Typing SVG">
+</p>
 
 ---
 
@@ -95,17 +95,13 @@ I'm passionate about technology, programming, creativity, and building useful di
 
 ## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SIRAJAHMED-24&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=SIRAJAHMED-24&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
 ---
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SIRAJAHMED-24&theme=tokyo-night&hide_border=true" />
-</p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=SIRAJAHMED-24&theme=tokyo-night&hide_border=true)
 
 ---
 
