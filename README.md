@@ -2,9 +2,7 @@
 
 ### 💻 Full Stack Developer | 🐍 Python Developer | 🎨 Graphic Designer | 🎓 Computer Science Student
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Python+Developer;Creative+Graphic+Designer;Computer+Science+Student" alt="Typing SVG">
-</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Python+Developer;Creative+Graphic+Designer;Computer+Science+Student)
 
 ---
 
