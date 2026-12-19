@@ -46,7 +46,7 @@ I'm passionate about technology, programming, creativity, and building useful di
   <img src="https://skillicons.dev/icons?i=html,css,js,react,php,c,cpp,python,java&perline=5" />
 </p>
 
-**Technologies I've Learned:**
+### 🛠️ Tools & Technologies
 
 - HTML – Web Page Structure
 - CSS – Web Page Styling
@@ -57,8 +57,6 @@ I'm passionate about technology, programming, creativity, and building useful di
 - C++ – Object-Oriented Programming
 - Python – Programming & Application Development
 - Java – Object-Oriented Programming
-
-### 🛠️ Tools & Technologies
 
 \<p>   \<img src="[https://skillicons.dev/icons?i=vscode,git,github,figma,photoshop](https://skillicons.dev/icons?i=vscode,git,github,figma,photoshop)" /> \</p>
 
