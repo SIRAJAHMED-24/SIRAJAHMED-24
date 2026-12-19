@@ -100,9 +100,13 @@ I'm passionate about technology, programming, creativity, and building useful di
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Contact Me
 
-\<p align="left">   \<a href="[https://github.com/SIRAJAHMED-24](https://github.com/SIRAJAHMED-24)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/siraj-ahmed-dahri-59b7a0454](https://www.linkedin.com/in/siraj-ahmed-dahri-59b7a0454)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.youtube.com/@NDEDITX44](https://www.youtube.com/@NDEDITX44)">     \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a> \</p>
+\<p align="left">   \<a href="[https://github.com/SIRAJAHMED-24](https://github.com/SIRAJAHMED-24)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/siraj-ahmed-dahri-59b7a0454](https://www.linkedin.com/in/siraj-ahmed-dahri-59b7a0454)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://discord.com/users/1579539000920641739](https://discord.com/users/1579539000920641739)">     \<img src="[https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />   \</a>   \<a href="[https://www.youtube.com/@NDEDITX44](https://www.youtube.com/@NDEDITX44)">     \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a> \</p>
+
+**Let's Connect!** 🤝
+
+I'm always open to connecting with developers, designers, and technology enthusiasts. Feel free to reach out and collaborate!
 
 ---
 
