@@ -40,11 +40,23 @@ I'm passionate about technology, programming, creativity, and building useful di
 - Digital Design
 - Visual Communication
 
-### 🐍 Programming Languages
+### 💻 Programming Languages & Web Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,html,css,js](https://skillicons.dev/icons?i=python,c,html,css,js)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,c,cpp,python,java&perline=5" />
+</p>
+
+**Technologies I've Learned:**
+
+- HTML – Web Page Structure
+- CSS – Web Page Styling
+- JavaScript – Programming & Interactivity
+- React – Frontend Development
+- PHP – Backend Development
+- C – Programming Fundamentals
+- C++ – Object-Oriented Programming
+- Python – Programming & Application Development
+- Java – Object-Oriented Programming
 
 ### 🛠️ Tools & Technologies
 
