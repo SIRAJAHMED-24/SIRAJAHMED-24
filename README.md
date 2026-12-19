@@ -95,13 +95,12 @@ I'm passionate about technology, programming, creativity, and building useful di
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=SIRAJAHMED-24&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
-
+[![GitHub Trophies](https://gitshine.com/trophy?username=SIRAJAHMED-24&theme=tokyonight&no-frame=true&no-bg=true)](https://gitshine.com/)
 ---
 
 ## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=SIRAJAHMED-24&theme=tokyo-night&hide_border=true)
+![GitHub Contributions](https://ghchart.rshah.org/0e75b6/SIRAJAHMED-24)
 
 ---
 
